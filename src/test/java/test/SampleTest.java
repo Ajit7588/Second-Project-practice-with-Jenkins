@@ -14,5 +14,6 @@ public class SampleTest {
 	  driver.get("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
 	  
 	  Thread.sleep(5000);
+	  System.out.println("hello ajit its working");
   }
 }
